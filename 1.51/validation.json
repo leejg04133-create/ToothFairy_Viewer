@@ -1,0 +1,22 @@
+{
+  "version": "1.51",
+  "base": "1.50 (10091a5)",
+  "build": "MSVC x64 including 1.51 Win32 version resources",
+  "sha256": "1c6a7a778db992d5cad3babd47f27f368e3b4e97d65723860a4fd1836de74d49",
+  "size": 44589056,
+  "regressionChecks": {
+    "hotkeys": "passed",
+    "island-orbit-light": "passed",
+    "island-ridge": "passed",
+    "island-shadow": "passed",
+    "layer-group": "passed",
+    "psd-filament": "passed",
+    "psd-filament-opaque": "passed",
+    "psd-light": "passed",
+    "psd-selected": "passed",
+    "sky-double-click": "passed",
+    "sky-drag": "passed",
+    "sky-twilight": "passed"
+  },
+  "localUpdaterProbe": "passed"
+}
