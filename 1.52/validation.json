@@ -1,0 +1,19 @@
+{
+  "version": "1.52",
+  "base": "1.51 (cd16d5b)",
+  "build": "MSVC x64 including Win32 version resources",
+  "sha256": "f0277c9448c2a203b5b87e541df845691f38ed524951b6122ba66dafefb47418",
+  "size": 75441664,
+  "regressionChecks": {
+    "legacy-and-modern-updater-protocols": "passed",
+    "stock-name-migration-and-sketchup-arguments": "passed",
+    "subsequent-update-and-legacy-link": "passed",
+    "existing-name-collision-and-custom-name": "passed",
+    "official-1.51-copy-replaced-and-FairyView-started": "passed in isolated desktop",
+    "pose-esc-save-choices": "passed in native fixture",
+    "file-loading-helper-failure-and-recovery": "passed in native fixture",
+    "loading-title-both-rendering-paths": "passed in native fixture",
+    "terrain-selection-depth": "passed in native fixture"
+  },
+  "localUpdaterProbe": "passed"
+}
