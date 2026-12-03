@@ -1,0 +1,32 @@
+{
+  "version": "1.53",
+  "base": "1.52 (f389450)",
+  "build": "MSVC x64 including Win32 version resources and 1.53 release notes",
+  "sha256": "be256e936e2aefdbf58051eee4ee8a0a68fd861882b83f77b6ef657e0123de8d",
+  "size": 71869952,
+  "sceneThumbnailComparison": {
+    "projectFormat": "SKP",
+    "sceneCount": 473,
+    "triangleCount": 1038348,
+    "firstVisibleRows": 9,
+    "baseline": "Scene thumbnail implementation before the speed fix",
+    "timeToAllVisibleThumbnailsMs": {
+      "baseline": 2312,
+      "optimized": 641
+    },
+    "nativeStoredThumbnailMs": 47,
+    "generatedGpuPreviews": {
+      "baseline": 8,
+      "optimized": 4
+    },
+    "panelPngIdentical": true,
+    "cameraUnchanged": true
+  },
+  "regressionChecks": {
+    "preview-save-and-reopen": "passed in a native fixture with imported and new scenes",
+    "same-feature-objects-as-tested-build": "passed, App and Renderer object hashes identical",
+    "win32-version-and-release-note-resource": "passed",
+    "1.52-manifest-offer-and-update-download": "passed with 1.52 updater code and exact 1.53 manifest and executable; bad checksum and size rejected",
+    "1.52-copy-replaced-and-FairyView-started": "passed in an isolated desktop through native startup; canonical name and legacy link verified"
+  }
+}

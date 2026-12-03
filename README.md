@@ -1,5 +1,12 @@
 # ToothFairy Viewer
 
+## FairyView 1.53
+
+SketchUp에 저장된 장면 썸네일을 장면 목록에서 바로 볼 수 있습니다. 저장된 그림이 없는 장면은 화면에 보이는 항목부터 미리보기를 채웁니다.
+
+[FairyView 1.53 받기](1.53/FairyView.exe) · [변경 사항](1.53/notes.txt) · [장면 목록 화면](1.53/scene-thumbnails.png)
+
+
 ## FairyView 1.52
 
 뷰어 실행 파일 이름이 **FairyView.exe**로 바뀌었습니다.
