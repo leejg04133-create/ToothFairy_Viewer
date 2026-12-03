@@ -2,7 +2,7 @@
   "product": "ToothFairy_Viewer",
   "version": "1.52",
   "file": "1.52/FairyView.exe",
-  "sha256": "f0277c9448c2a203b5b87e541df845691f38ed524951b6122ba66dafefb47418",
-  "size": 75441664,
-  "notes": "FairyView.exe 실행 파일 이름 변경, 포즈 편집기 저장 확인과 장면 배경 제거, 파일 로딩 화면과 지형 선택 박스 수정"
+  "sha256": "9b976bef8fa22dca06a6da02f871dc679c1c6731aea995cad3b974dec0b501bc",
+  "size": 76326912,
+  "notes": "FairyView.exe 실행 파일 이름 변경, 포즈 편집기 저장 확인과 장면 배경 제거, 파일 로딩 화면과 지형 선택 박스 수정, 나무와 부쉬 지면 이동 수정"
 }

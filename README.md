@@ -4,7 +4,7 @@
 
 뷰어 실행 파일 이름이 **FairyView.exe**로 바뀌었습니다.
 
-[FairyView 1.52 받기](1.52/FairyView.exe) · [변경 사항](1.52/notes.txt)
+[FairyView 1.52 받기](1.52/FairyView.exe) · [변경 사항](1.52/notes.txt) · [나무 이동 화면](1.52/plant-ground-placement.png) · [부쉬 이동 화면](1.52/bush-ground-placement.png)
 
 
 1.42: 현재 작업 자동 저장 후 업데이트

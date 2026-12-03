@@ -2,8 +2,8 @@
   "version": "1.52",
   "base": "1.51 (cd16d5b)",
   "build": "MSVC x64 including Win32 version resources",
-  "sha256": "f0277c9448c2a203b5b87e541df845691f38ed524951b6122ba66dafefb47418",
-  "size": 75441664,
+  "sha256": "9b976bef8fa22dca06a6da02f871dc679c1c6731aea995cad3b974dec0b501bc",
+  "size": 76326912,
   "regressionChecks": {
     "legacy-and-modern-updater-protocols": "passed",
     "stock-name-migration-and-sketchup-arguments": "passed",
@@ -13,7 +13,9 @@
     "pose-esc-save-choices": "passed in native fixture",
     "file-loading-helper-failure-and-recovery": "passed in native fixture",
     "loading-title-both-rendering-paths": "passed in native fixture",
-    "terrain-selection-depth": "passed in native fixture"
+    "terrain-selection-depth": "passed in native fixture",
+    "terrain-tree-and-bush-floor-drag": "passed in native paired baseline and fix test, same view and drop coordinates",
+    "initial-marker-press-and-standalone-bush-origin": "passed in native fixture, includes inclined standalone bush and previously offset bush"
   },
   "localUpdaterProbe": "passed"
 }
