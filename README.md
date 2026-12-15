@@ -1,4 +1,12 @@
-# ToothFairy Viewer
+# ToothFairy Viewer
+
+## FairyView 1.54
+
+구름을 **Ctrl+Shift+드래그**로 복사하고 **Ctrl+Shift+더블클릭**으로 지울 수 있습니다. 두 구름 프리셋은 편집한 배치를 각각 기억합니다.
+
+오브젝트를 이동·회전하거나 크기를 조절할 때 숫자를 입력하면 해당 값이 바뀝니다. **Enter**로 적용하면 숫자 키로 다시 패스를 선택할 수 있습니다.
+
+[FairyView 1.54 받기](1.54/FairyView.exe) · [변경 사항](1.54/notes.txt) · [구름 화면](1.54/clouds.png)
 
 ## FairyView 1.53
 

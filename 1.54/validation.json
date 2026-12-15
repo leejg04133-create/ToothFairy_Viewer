@@ -1,0 +1,46 @@
+{
+  "version": "1.54",
+  "base": "1.53 (5e23fdb)",
+  "build": "MSVC x64",
+  "sha256": "cb219f54f8041ec69078d63bdeb2f8b1da7ec0dd210160a31b5fe33e2dad3bcc",
+  "size": 100893696,
+  "windowsFileVersion": "1.54",
+  "windowsProductVersion": "1.54",
+  "checks": {
+    "TRANSFORM NUMBER": {
+      "result": "passed",
+      "checks": 26
+    },
+    "HOTKEY UPDATE": {
+      "result": "passed",
+      "checks": 75
+    },
+    "CLOUD POINTER": {
+      "result": "passed",
+      "checks": 105
+    },
+    "CLOUD EDIT": {
+      "result": "passed",
+      "checks": 40
+    },
+    "CLOUD FORM": {
+      "result": "passed",
+      "checks": 31
+    },
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 40
+    }
+  },
+  "cloudDaylightViewportPngRgbError": [
+    0,
+    0
+  ],
+  "releaseHistory": [
+    "1.54",
+    "1.53",
+    "1.52",
+    "1.51",
+    "1.50"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.53",
-  "file": "1.53/FairyView.exe",
-  "sha256": "be256e936e2aefdbf58051eee4ee8a0a68fd861882b83f77b6ef657e0123de8d",
-  "size": 71869952,
-  "notes": "SketchUp 장면 썸네일 가져오기 및 장면 목록 표시 속도 개선"
+  "version": "1.54",
+  "file": "1.54/FairyView.exe",
+  "sha256": "cb219f54f8041ec69078d63bdeb2f8b1da7ec0dd210160a31b5fe33e2dad3bcc",
+  "size": 100893696,
+  "notes": "구름 복사·삭제와 프리셋별 배치 저장, 이동·회전·크기 조절 중 숫자 입력 수정, 지형 회전과 해안 표현 개선"
 }
