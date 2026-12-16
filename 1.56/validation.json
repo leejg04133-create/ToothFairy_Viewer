@@ -1,0 +1,34 @@
+{
+  "version": "1.56",
+  "base": "1.55 (7492608)",
+  "build": "MSVC x64",
+  "sha256": "45ba9621ed994664fb67e0eb5868eda2cdd2d35ed457e217d7efcf4c9fecff21",
+  "size": 91923456,
+  "windowsFileVersion": "1.56",
+  "windowsProductVersion": "1.56",
+  "checks": {
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 40
+    },
+    "TIP BANNER": {
+      "result": "passed",
+      "checks": 154
+    },
+    "STANDARD SELECTED PSD": {
+      "result": "passed",
+      "checks": 17
+    },
+    "SEA SOLAR PASS": {
+      "result": "passed",
+      "checks": 22
+    }
+  },
+  "releaseHistory": [
+    "1.56",
+    "1.55",
+    "1.54",
+    "1.53",
+    "1.52"
+  ]
+}
