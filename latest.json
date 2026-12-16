@@ -2,7 +2,7 @@
   "product": "ToothFairy_Viewer",
   "version": "1.55",
   "file": "1.55/FairyView.exe",
-  "sha256": "dbe0bbadf2195ab96895fe3716a935e11478562cc4215db84af36d22f695a9a2",
-  "size": 100900864,
-  "notes": "툴팁배너 표시 설정 저장, 음영 기본값 30%, 전체·선택·병합 내보내기 개선"
+  "sha256": "835c1fa690eded94c9b1362c2c4c5db793b6d6bae1519ff019882cf4a2bef1dd",
+  "size": 100927488,
+  "notes": "툴팁배너 표시 설정 저장, 음영 기본값 30%, 전체·선택·병합 내보내기 개선 · 붙여넣기 후 스포이드 안정성, 사진 포즈 미리보기, 장면 썸네일 개선"
 }

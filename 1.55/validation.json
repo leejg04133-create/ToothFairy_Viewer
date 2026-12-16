@@ -2,8 +2,8 @@
   "version": "1.55",
   "base": "1.54 (60f3653)",
   "build": "MSVC x64",
-  "sha256": "dbe0bbadf2195ab96895fe3716a935e11478562cc4215db84af36d22f695a9a2",
-  "size": 100900864,
+  "sha256": "835c1fa690eded94c9b1362c2c4c5db793b6d6bae1519ff019882cf4a2bef1dd",
+  "size": 100927488,
   "windowsFileVersion": "1.55",
   "windowsProductVersion": "1.55",
   "checks": {
@@ -38,6 +38,22 @@
     "RELEASE NOTES": {
       "result": "passed",
       "checks": 40
+    },
+    "IMPORT MATERIAL": {
+      "result": "passed",
+      "checks": 17
+    },
+    "POSE EDITOR": {
+      "result": "passed",
+      "checks": 110
+    },
+    "SCENE CAMERA": {
+      "result": "passed",
+      "checks": 9
+    },
+    "SCENE CAMERA PORTRAIT": {
+      "result": "passed",
+      "checks": 9
     }
   },
   "shadePsdOpacityByte": 77,
@@ -61,5 +77,73 @@
     "selectionPixelsOver3": 574,
     "maxChannelDifference": 29,
     "permittedFractionInExistingTest": 0.01
+  },
+  "predecessor": "1.55 (a1a2aa4)",
+  "selectedPsdAlpha": {
+    "visibleTexture": 255,
+    "occludedSelection": 0,
+    "sampleSize": "7x7",
+    "scenes": [
+      "standard Filament",
+      "lit Filament"
+    ]
+  },
+  "shaderOffAndZeroMatchWithSun": true,
+  "importMaterial": {
+    "sampleCount": 24,
+    "order": [
+      1,
+      2,
+      1
+    ],
+    "saveAndReopen": true,
+    "fixture": "Two SKP files passed through the placement code with a simulated clipboard response."
+  },
+  "testTimings": {
+    "beforeBodyShownWithinMs": [
+      2156,
+      1766,
+      1734
+    ],
+    "afterBodyShownWithinMs": [
+      1188,
+      1266,
+      1203
+    ],
+    "afterPhotoPreviewMs": [
+      27,
+      22,
+      28
+    ],
+    "cameraOrbitBeforeFps": [
+      59.9,
+      60.0,
+      60.1
+    ],
+    "cameraOrbitAfterFps": [
+      60.0,
+      60.2,
+      60.2
+    ],
+    "firstVisibleMs": 1469,
+    "firstGenerated": 4,
+    "firstPanelFps": 60.4,
+    "reopenVisibleMs": 485,
+    "reopenGenerated": 0,
+    "reopenPanelFps": 59.7,
+    "portraitVisibleMs": 1406,
+    "portraitGenerated": 4,
+    "portraitPanelFps": 60.4,
+    "releasePhotoPreviewMs": [
+      1804,
+      22,
+      23
+    ],
+    "releaseBodyShownWithinMs": [
+      22750,
+      1281,
+      1234
+    ],
+    "context": "RTX 4070 Ti SUPER. Three 84-frame orbit runs per build, original before system restart. Pose timings include first run following a system restart and two subsequent launches. Timings vary by system and cache state. Paired body and preview times are from an earlier build during development. The release measurements are listed separately."
   }
 }
