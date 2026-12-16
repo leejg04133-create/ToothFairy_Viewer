@@ -1,0 +1,65 @@
+{
+  "version": "1.55",
+  "base": "1.54 (60f3653)",
+  "build": "MSVC x64",
+  "sha256": "dbe0bbadf2195ab96895fe3716a935e11478562cc4215db84af36d22f695a9a2",
+  "size": 100900864,
+  "windowsFileVersion": "1.55",
+  "windowsProductVersion": "1.55",
+  "checks": {
+    "STANDARD SELECTED PSD": {
+      "result": "passed",
+      "checks": 17
+    },
+    "FILAMENT EXPORT": {
+      "result": "passed",
+      "checks": 51
+    },
+    "SEA SOLAR PASS": {
+      "result": "passed",
+      "checks": 22
+    },
+    "LIVE WATER LIGHT": {
+      "result": "passed",
+      "checks": 35
+    },
+    "DISPLAY AND EDIT": {
+      "result": "passed",
+      "checks": 1
+    },
+    "TIP BANNER": {
+      "result": "passed",
+      "checks": 154
+    },
+    "HUD COVERAGE": {
+      "result": "passed",
+      "checks": 1
+    },
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 40
+    }
+  },
+  "shadePsdOpacityByte": 77,
+  "savedShadePercent": [
+    100,
+    47,
+    30
+  ],
+  "tipBannersReopenOff": true,
+  "releaseHistory": [
+    "1.55",
+    "1.54",
+    "1.53",
+    "1.52",
+    "1.51"
+  ],
+  "realtimeLightingComparison": {
+    "cameraPixels": 80240,
+    "skyOpacityPercent": 55,
+    "fullPixelsOver3": 634,
+    "selectionPixelsOver3": 574,
+    "maxChannelDifference": 29,
+    "permittedFractionInExistingTest": 0.01
+  }
+}

@@ -1,8 +1,8 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.54",
-  "file": "1.54/FairyView.exe",
-  "sha256": "cb219f54f8041ec69078d63bdeb2f8b1da7ec0dd210160a31b5fe33e2dad3bcc",
-  "size": 100893696,
-  "notes": "구름 복사·삭제와 프리셋별 배치 저장, 이동·회전·크기 조절 중 숫자 입력 수정, 지형 회전과 해안 표현 개선"
+  "version": "1.55",
+  "file": "1.55/FairyView.exe",
+  "sha256": "dbe0bbadf2195ab96895fe3716a935e11478562cc4215db84af36d22f695a9a2",
+  "size": 100900864,
+  "notes": "툴팁배너 표시 설정 저장, 음영 기본값 30%, 전체·선택·병합 내보내기 개선"
 }
