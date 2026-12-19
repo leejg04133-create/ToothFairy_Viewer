@@ -1,8 +1,8 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.56",
-  "file": "1.56/FairyView.exe",
-  "sha256": "45ba9621ed994664fb67e0eb5868eda2cdd2d35ed457e217d7efcf4c9fecff21",
-  "size": 91923456,
-  "notes": "장면별 개체 숨김 및 태그 표시 복원, 새 장면 SKP 저장, 나무 밑동의 지면 무늬 연결, 툴팁배너 배치 개선, 대형 모델 그림자 준비 시간 단축"
+  "version": "1.57",
+  "file": "1.57/FairyView.exe",
+  "sha256": "b6de6ca0e12a78a1441f1680413167918d45782afa85ba53e8f9328b621850a4",
+  "size": 70219264,
+  "notes": "지형 메뉴 끔(전에 만든 섬과 바다는 보관하며 화면에는 나오지 않음), 바꾼 그림자·음영 색을 단독 보기와 내보내기에 적용, 사진을 넣으면 포즈 바로 적용(photo-pose 폴더 필요), 캐릭터 기본 동작 내장, 오픈소스 고지 추가"
 }

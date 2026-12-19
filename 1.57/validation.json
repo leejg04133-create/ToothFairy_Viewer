@@ -1,0 +1,38 @@
+{
+  "version": "1.57",
+  "base": "1.56 (2dca00c)",
+  "build": "MSVC x64",
+  "sha256": "b6de6ca0e12a78a1441f1680413167918d45782afa85ba53e8f9328b621850a4",
+  "size": 70219264,
+  "windowsFileVersion": "1.57",
+  "windowsProductVersion": "1.57",
+  "checks": {
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 40
+    },
+    "TIP BANNER": {
+      "result": "passed",
+      "checks": 154
+    },
+    "STANDARD SELECTED PSD": {
+      "result": "passed",
+      "checks": 17
+    },
+    "HUD COVERAGE": {
+      "result": "passed",
+      "checks": 1
+    },
+    "POSE EDITOR": {
+      "result": "passed",
+      "checks": 110
+    }
+  },
+  "releaseHistory": [
+    "1.57",
+    "1.56",
+    "1.55",
+    "1.54",
+    "1.53"
+  ]
+}
