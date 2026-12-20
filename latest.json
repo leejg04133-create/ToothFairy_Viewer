@@ -1,8 +1,14 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.57",
-  "file": "1.57/FairyView.exe",
-  "sha256": "b6de6ca0e12a78a1441f1680413167918d45782afa85ba53e8f9328b621850a4",
-  "size": 70219264,
-  "notes": "지형 메뉴 끔(전에 만든 섬과 바다는 보관하며 화면에는 나오지 않음), 바꾼 그림자·음영 색을 단독 보기와 내보내기에 적용, 사진을 넣으면 포즈 바로 적용(photo-pose 폴더 필요), 캐릭터 기본 동작 내장, 오픈소스 고지 추가"
+  "version": "1.59",
+  "file": "1.59/FairyViewUpdate.exe",
+  "sha256": "214c63125a5c414cf65947a733adab746f2ce210c43df882f48be6db3f0d7d93",
+  "size": 310784,
+  "notes": "영상 속 인물별 동작 교체와 타임라인 편집을 지원합니다. 업데이트를 적용하면 포즈 인식을 포함한 실행 파일(약 152MB)을 한 번에 받습니다.",
+  "release": {
+    "file": "FairyView.exe",
+    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.59/FairyView.exe",
+    "size": 151633408,
+    "sha256": "855c2da43c2cb93388dcc8d86b8d31b8923422b7f6c83f2ac9070d21eea6b564"
+  }
 }
