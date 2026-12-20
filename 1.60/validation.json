@@ -1,0 +1,37 @@
+{
+  "version": "1.60",
+  "base": "1.59 (8bbcc80)",
+  "build": "MSVC x64",
+  "sha256": "1597cfaea6e1a95034bd00ec65ec9b36783112fe2a26886363f6fb34ffc54174",
+  "size": 151542784,
+  "windowsFileVersion": "1.60",
+  "windowsProductVersion": "1.60",
+  "updateHelper": {
+    "file": "1.60/FairyViewUpdate.exe",
+    "sha256": "db5d5f8f017b43ccd91a3e24516b09a963a16867da78608a8e40ff9ce731eda1",
+    "size": 310784
+  },
+  "checks": {
+    "POSE EDITOR": {
+      "result": "passed",
+      "checks": 116
+    },
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 36
+    },
+    "STOCK AND USER MOTIONS": {
+      "result": "passed",
+      "maleBuiltins": 5,
+      "femaleBuiltins": 5,
+      "customClipsAfterRestart": 2
+    }
+  },
+  "releaseHistory": [
+    "1.60",
+    "1.59",
+    "1.58",
+    "1.57",
+    "1.56"
+  ]
+}
