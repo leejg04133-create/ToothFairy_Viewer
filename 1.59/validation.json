@@ -1,0 +1,31 @@
+{
+  "version": "1.59",
+  "base": "1.57 (1f93fdf), local 1.58",
+  "build": "MSVC x64",
+  "sha256": "855c2da43c2cb93388dcc8d86b8d31b8923422b7f6c83f2ac9070d21eea6b564",
+  "size": 151633408,
+  "windowsFileVersion": "1.59",
+  "windowsProductVersion": "1.59",
+  "updateHelper": {
+    "file": "1.59/FairyViewUpdate.exe",
+    "sha256": "214c63125a5c414cf65947a733adab746f2ce210c43df882f48be6db3f0d7d93",
+    "size": 310784
+  },
+  "checks": {
+    "POSE EDITOR": {
+      "result": "passed",
+      "checks": 112
+    },
+    "RELEASE NOTES": {
+      "result": "passed",
+      "checks": 40
+    }
+  },
+  "releaseHistory": [
+    "1.59",
+    "1.58",
+    "1.57",
+    "1.56",
+    "1.55"
+  ]
+}
