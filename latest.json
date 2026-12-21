@@ -1,14 +1,14 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.61",
-  "file": "1.61/FairyViewUpdate.exe",
-  "sha256": "b975c31d95854a41b322dfa21da0a6c684526b33019864666f80983b9febb54d",
+  "version": "1.62",
+  "file": "1.62/FairyViewUpdate.exe",
+  "sha256": "e5d5a189944da636040c8b03bc7444651614d54a8aa190b9788273d6908ca8d9",
   "size": 311808,
-  "notes": "두 사람이 함께 찍은 사진을 포즈로 가져오고, 포즈를 클립 스튜디오 페인트로 바로 보낼 수 있습니다. 캐릭터가 없어도 포즈 편집기를 열 수 있습니다. 받는 파일은 약 1GB입니다.",
+  "notes": "새 버전을 뷰어 안에서 받습니다. 받는 동안 버전 단추 밑에 진행이 보이고, 다 받으면 다시 시작으로 적용합니다. 두 사람 사진 포즈와 클립 스튜디오로 보내기가 들어 있고, 받는 파일은 약 1GB입니다.",
   "release": {
     "file": "FairyView.exe",
-    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.61/FairyView.exe",
-    "size": 1091963904,
-    "sha256": "6f80e0d8fa80ac875d2f2361dbbf69a2a7a030182b12b4833b3b776d75033f35"
+    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.62/FairyView.exe",
+    "size": 1091971584,
+    "sha256": "9629bd2f5fbf7aac3b7c73c5d082269ccb349bfcfb0bf46ef2b868720580e7fe"
   }
 }
