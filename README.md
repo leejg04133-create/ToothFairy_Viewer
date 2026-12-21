@@ -1,5 +1,13 @@
 # ToothFairy Viewer
 
+## FairyView 1.63
+
+**영상 속 여러 사람을 사진처럼 함께 세워요.** 가져오기 전에 뺄 사람을 고를 수 있고, 캐릭터 체형에 골반 높이 슬라이더가 생겼어요.
+
+기존 사용자는 뷰어 설정의 버전 단추로 업데이트해 주세요. 새로 설치할 때는 **FairyView.exe** 하나만 받으세요(약 1GB).
+
+[FairyView 1.63 받기](https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.63/FairyView.exe) · [변경 사항](1.63/notes.txt)
+
 ## FairyView 1.62
 
 **새 버전을 뷰어 안에서 받습니다.** 받는 동안 설정의 버전 단추 밑에 얼마나 받았는지 보이고, 뷰어는 그대로 쓸 수 있습니다. 다 받으면 다시 시작을 눌러 적용합니다.

@@ -1,14 +1,14 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.62",
-  "file": "1.62/FairyViewUpdate.exe",
-  "sha256": "e5d5a189944da636040c8b03bc7444651614d54a8aa190b9788273d6908ca8d9",
+  "version": "1.63",
+  "file": "1.63/FairyViewUpdate.exe",
+  "sha256": "a07feb685a47f1489891951f453be1b8c358a678231c882df095f56a111f4e23",
   "size": 311808,
-  "notes": "새 버전을 뷰어 안에서 받습니다. 받는 동안 버전 단추 밑에 진행이 보이고, 다 받으면 다시 시작으로 적용합니다. 두 사람 사진 포즈와 클립 스튜디오로 보내기가 들어 있고, 받는 파일은 약 1GB입니다.",
+  "notes": "영상 속 여러 사람을 사진처럼 함께 세우고, 가져오기 전에 뺄 사람을 고를 수 있어요. 골반 높이 슬라이더와 체형·포즈 편집기 고침이 들어 있어요. 받는 파일은 약 1GB입니다.",
   "release": {
     "file": "FairyView.exe",
-    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.62/FairyView.exe",
-    "size": 1091971584,
-    "sha256": "9629bd2f5fbf7aac3b7c73c5d082269ccb349bfcfb0bf46ef2b868720580e7fe"
+    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.63/FairyView.exe",
+    "size": 1092364288,
+    "sha256": "8bfbf9edc68a12fb861923462e346398f29798e7b6f0d36f54138ef55f6027fd"
   }
 }
