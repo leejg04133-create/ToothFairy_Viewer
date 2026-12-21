@@ -1,0 +1,43 @@
+{
+  "version": "1.61",
+  "base": "1.60 (b0f6684)",
+  "build": "MSVC x64",
+  "sha256": "6f80e0d8fa80ac875d2f2361dbbf69a2a7a030182b12b4833b3b776d75033f35",
+  "size": 1091963904,
+  "windowsFileVersion": "1.61",
+  "windowsProductVersion": "1.61",
+  "updateHelper": {
+    "file": "1.61/FairyViewUpdate.exe",
+    "sha256": "b975c31d95854a41b322dfa21da0a6c684526b33019864666f80983b9febb54d",
+    "size": 311808
+  },
+  "checks": [
+    {
+      "name": "배포용 빌드 검사(격리 꺼짐·시계 기준 켜짐)",
+      "result": "통과"
+    },
+    {
+      "name": "실제 앱 실행: 새 소식 1.61, 시작 카드 캐릭터 편집 버튼",
+      "result": "통과"
+    },
+    {
+      "name": "캐릭터 없이 포즈 편집기 열기(버튼·Shift+Tab), 닫은 뒤 장면에 캐릭터 없음",
+      "result": "통과"
+    },
+    {
+      "name": "배포용 EXE에서 두 사람 사진 읽기(사진 1장)",
+      "result": "통과"
+    },
+    {
+      "name": "클립 스튜디오로 보내기(같은 코드의 시험판, 마우스를 움직이는 중)",
+      "result": "통과"
+    }
+  ],
+  "releaseHistory": [
+    "1.61",
+    "1.60",
+    "1.59",
+    "1.58",
+    "1.57"
+  ]
+}
