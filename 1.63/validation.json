@@ -2,13 +2,13 @@
   "version": "1.63",
   "base": "1.62 (1e0d3f2)",
   "build": "MSVC x64",
-  "sha256": "8bfbf9edc68a12fb861923462e346398f29798e7b6f0d36f54138ef55f6027fd",
-  "size": 1092364288,
+  "sha256": "a02a61821f7c39eed8d9d2769935057fede4d28bb61a2e5e2fe52a28e1beda0f",
+  "size": 1092366336,
   "windowsFileVersion": "1.63",
   "windowsProductVersion": "1.63",
   "updateHelper": {
     "file": "1.63/FairyViewUpdate.exe",
-    "sha256": "a07feb685a47f1489891951f453be1b8c358a678231c882df095f56a111f4e23",
+    "sha256": "fa21e2084488a0b01155f3d4b10e518f72ffa82bda29f2ecaa2703bd9c397848",
     "size": 311808
   },
   "checks": [
