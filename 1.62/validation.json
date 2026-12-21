@@ -1,0 +1,39 @@
+{
+  "version": "1.62",
+  "base": "1.61 (307ba2d)",
+  "build": "MSVC x64",
+  "sha256": "9629bd2f5fbf7aac3b7c73c5d082269ccb349bfcfb0bf46ef2b868720580e7fe",
+  "size": 1091971584,
+  "windowsFileVersion": "1.62",
+  "windowsProductVersion": "1.62",
+  "updateHelper": {
+    "file": "1.62/FairyViewUpdate.exe",
+    "sha256": "e5d5a189944da636040c8b03bc7444651614d54a8aa190b9788273d6908ca8d9",
+    "size": 311808
+  },
+  "checks": [
+    {
+      "name": "배포용 빌드 검사(격리 꺼짐·시계 기준 켜짐)",
+      "result": "통과"
+    },
+    {
+      "name": "실제 앱 실행: 새 소식 1.62, 설정의 버전 표시",
+      "result": "통과"
+    },
+    {
+      "name": "뷰어 안에서 새 버전 받기(같은 코드의 시험판으로 공개 1.61을 받아 교체·재시작)",
+      "result": "통과"
+    },
+    {
+      "name": "1.61에서 확인한 항목(캐릭터 없이 포즈 편집기, 두 사람 사진 읽기)",
+      "result": "1.61에서 통과, 1.62에서 다시 하지 않음"
+    }
+  ],
+  "releaseHistory": [
+    "1.62",
+    "1.61",
+    "1.60",
+    "1.59",
+    "1.58"
+  ]
+}
