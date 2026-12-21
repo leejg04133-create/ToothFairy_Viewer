@@ -1,14 +1,14 @@
 {
   "product": "ToothFairy_Viewer",
-  "version": "1.60",
-  "file": "1.60/FairyViewUpdate.exe",
-  "sha256": "db5d5f8f017b43ccd91a3e24516b09a963a16867da78608a8e40ff9ce731eda1",
-  "size": 310784,
-  "notes": "기본 동작은 서 있기, 앉기, 걷기, 달리기, 제자리 점프 5개로 정리했습니다. 직접 저장한 동작은 유지됩니다. 삭제된 변형 동작은 이전 장면에서 저장한 자세로 멈춰 있습니다.",
+  "version": "1.61",
+  "file": "1.61/FairyViewUpdate.exe",
+  "sha256": "b975c31d95854a41b322dfa21da0a6c684526b33019864666f80983b9febb54d",
+  "size": 311808,
+  "notes": "두 사람이 함께 찍은 사진을 포즈로 가져오고, 포즈를 클립 스튜디오 페인트로 바로 보낼 수 있습니다. 캐릭터가 없어도 포즈 편집기를 열 수 있습니다. 받는 파일은 약 1GB입니다.",
   "release": {
     "file": "FairyView.exe",
-    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.60/FairyView.exe",
-    "size": 151542784,
-    "sha256": "1597cfaea6e1a95034bd00ec65ec9b36783112fe2a26886363f6fb34ffc54174"
+    "url": "https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.61/FairyView.exe",
+    "size": 1091963904,
+    "sha256": "6f80e0d8fa80ac875d2f2361dbbf69a2a7a030182b12b4833b3b776d75033f35"
   }
 }
