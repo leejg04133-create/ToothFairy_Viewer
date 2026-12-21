@@ -1,0 +1,35 @@
+{
+  "version": "1.63",
+  "base": "1.62 (1e0d3f2)",
+  "build": "MSVC x64",
+  "sha256": "8bfbf9edc68a12fb861923462e346398f29798e7b6f0d36f54138ef55f6027fd",
+  "size": 1092364288,
+  "windowsFileVersion": "1.63",
+  "windowsProductVersion": "1.63",
+  "updateHelper": {
+    "file": "1.63/FairyViewUpdate.exe",
+    "sha256": "a07feb685a47f1489891951f453be1b8c358a678231c882df095f56a111f4e23",
+    "size": 311808
+  },
+  "checks": [
+    {
+      "name": "배포용 빌드 검사(격리 꺼짐·시계 기준 켜짐)",
+      "result": "통과"
+    },
+    {
+      "name": "번호 확인: 파일 버전 1.63, 뷰어 안 버전 1.63, 새 소식 1.63~1.59",
+      "result": "통과"
+    },
+    {
+      "name": "1.62 이후 고친 것(영상 여러 사람 배치, 빼고 가져오기, 골반 높이, 포즈 편집기 키·손 조작, 화면 고침)",
+      "result": "고칠 때마다 실제 앱에서 확인"
+    }
+  ],
+  "releaseHistory": [
+    "1.63",
+    "1.62",
+    "1.61",
+    "1.60",
+    "1.59"
+  ]
+}
