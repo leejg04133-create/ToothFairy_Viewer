@@ -1,0 +1,39 @@
+{
+  "version": "1.64",
+  "base": "1.63 (2f0aa0b)",
+  "build": "MSVC x64",
+  "sha256": "4e420784efb334cede96a3281ff8a6d8428955ddac5ae6f1f348bed408f31c2f",
+  "size": 1093004800,
+  "windowsFileVersion": "1.64",
+  "windowsProductVersion": "1.64",
+  "updateHelper": {
+    "file": "1.64/FairyViewUpdate.exe",
+    "sha256": "fe0583f071d15fe5667bd65ad04b56fe0992617e0cb0b0a34a07bc275b374ce5",
+    "size": 311808
+  },
+  "checks": [
+    {
+      "name": "배포용 빌드 검사(격리 꺼짐·시계 기준 켜짐)",
+      "result": "통과"
+    },
+    {
+      "name": "번호 확인: 파일 버전 1.64, 새 소식 1.64~1.60",
+      "result": "통과"
+    },
+    {
+      "name": "앞서 써 보고 확인한 실행 파일과 모든 함수 비교(번호와 새 소식만 다름)",
+      "result": "통과"
+    },
+    {
+      "name": "1.63 이후 고친 것(시네마, 그림자·조명·필터 속도, 칠하기, 사진·영상 포즈, 조작 고침)",
+      "result": "고칠 때마다 실제 앱에서 확인"
+    }
+  ],
+  "releaseHistory": [
+    "1.64",
+    "1.63",
+    "1.62",
+    "1.61",
+    "1.60"
+  ]
+}
