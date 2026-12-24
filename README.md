@@ -1,5 +1,13 @@
 # ToothFairy Viewer
 
+## FairyView 1.64
+
+**영화 같은 시네마 셰이더가 생겼어요.** 큰 스케치업 파일에서 그림자와 조명이 빨라졌고, 페인트통과 스포이드가 스케치업처럼 칠해져요. 필터, 사진과 영상 포즈, 조작 고침도 들어 있어요.
+
+기존 사용자는 뷰어 설정의 버전 단추로 업데이트해 주세요. 새로 설치할 때는 **FairyView.exe** 하나만 받으세요(약 1GB).
+
+[FairyView 1.64 받기](https://github.com/leejg04133-create/ToothFairy_Viewer/releases/download/v1.64/FairyView.exe) · [변경 사항](1.64/notes.txt)
+
 ## FairyView 1.63
 
 **영상 속 여러 사람을 사진처럼 함께 세워요.** 가져오기 전에 뺄 사람을 고를 수 있고, 캐릭터 체형에 골반 높이 슬라이더가 생겼어요.
